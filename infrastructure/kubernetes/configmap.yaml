@@ -1,0 +1,13 @@
+# ConfigMaps para configurações não sensíveis
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: microservices
+data:
+  NODE_ENV: "production"
+  KAFKA_BROKERS: "kafka:9092"
+  AUTH_SERVICE_URL: "http://auth-service:3002"
+  ORDERS_SERVICE_URL: "http://orders-service:3003"
+  NOTIFICATIONS_SERVICE_URL: "http://notifications-service:3004"
+  REDIS_URL: "redis://redis:6379"

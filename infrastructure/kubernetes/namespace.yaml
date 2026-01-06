@@ -1,0 +1,7 @@
+# Namespace para isolar os recursos do projeto
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: microservices
+  labels:
+    app: orders-system

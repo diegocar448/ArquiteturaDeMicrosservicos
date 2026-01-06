@@ -1,0 +1,41 @@
+{
+  "name": "microservicos-pedidos",
+  "version": "1.0.0",
+  "description": "Sistema de Pedidos com Arquitetura de Microserviços",
+  "private": true,
+  "scripts": {
+    "install:all": "npm run install:auth && npm run install:orders && npm run install:notifications && npm run install:gateway && npm run install:frontend",
+    "install:auth": "cd services/auth-service && npm install",
+    "install:orders": "cd services/orders-service && npm install",
+    "install:notifications": "cd services/notifications-service && npm install",
+    "install:gateway": "cd services/api-gateway && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "dev:auth": "cd services/auth-service && npm run start:dev",
+    "dev:orders": "cd services/orders-service && npm run start:dev",
+    "dev:notifications": "cd services/notifications-service && npm run start:dev",
+    "dev:gateway": "cd services/api-gateway && npm run start:dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:all": "npm run build:auth && npm run build:orders && npm run build:notifications && npm run build:gateway && npm run build:frontend",
+    "build:auth": "cd services/auth-service && npm run build",
+    "build:orders": "cd services/orders-service && npm run build",
+    "build:notifications": "cd services/notifications-service && npm run build",
+    "build:gateway": "cd services/api-gateway && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "docker:build": "docker-compose build",
+    "k8s:apply": "kubectl apply -f infrastructure/kubernetes/",
+    "k8s:delete": "kubectl delete -f infrastructure/kubernetes/"
+  },
+  "keywords": [
+    "microservices",
+    "nestjs",
+    "react",
+    "kafka",
+    "kubernetes",
+    "docker"
+  ],
+  "author": "Diego",
+  "license": "MIT"
+}
